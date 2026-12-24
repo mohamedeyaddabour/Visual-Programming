@@ -1,0 +1,19 @@
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple_Calculator.Form1.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.csproj.GenerateResource.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.AssemblyInfoInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.AssemblyInfo.cs
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.sourcelink.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.deps.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.runtimeconfig.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.runtimeconfig.dev.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\bin\Debug\net10.0-windows\Simple Calculator.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\refint\Simple Calculator.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple Calculator.genruntimeconfig.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\ref\Simple Calculator.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Simple Calculator\Simple Calculator\obj\Debug\net10.0-windows\Simple C.6E71AD4B.Up2Date

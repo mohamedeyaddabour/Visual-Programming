@@ -1,0 +1,53 @@
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\database.db
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.exe
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.deps.json
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.runtimeconfig.json
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.runtimeconfig.dev.json
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.pdb
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\System.Data.SQLite.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.AssemblyReference.cache
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\LoginRegisterDatabase.Login.resources
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\LoginRegisterDatabase.Register.resources
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.GenerateResource.cache
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.AssemblyInfoInputs.cache
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.AssemblyInfo.cs
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Re.9EAB5D47.Up2Date
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\refint\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.pdb
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.genruntimeconfig.cache
+C:\Users\Mohamed\Documents\Visual Programming\Windows Application\Week 10\Week10\Login&Register+Database\obj\Debug\net10.0-windows\ref\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\database.db
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.deps.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.runtimeconfig.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.runtimeconfig.dev.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\Login&Register+Database.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\System.Data.SQLite.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\bin\Debug\net10.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.AssemblyReference.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\LoginRegisterDatabase.Login.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\LoginRegisterDatabase.Register.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.GenerateResource.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.AssemblyInfoInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.AssemblyInfo.cs
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.sourcelink.json
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Re.9EAB5D47.Up2Date
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\refint\Login&Register+Database.dll
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\Login&Register+Database.genruntimeconfig.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Homeworks\Visual-Programming\Login and Register with Database\Login&Register+Database\obj\Debug\net10.0-windows\ref\Login&Register+Database.dll
