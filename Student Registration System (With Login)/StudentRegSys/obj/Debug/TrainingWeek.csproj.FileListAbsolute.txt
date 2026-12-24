@@ -1,0 +1,23 @@
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\bin\Debug\TrainingWeek.exe.config
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\bin\Debug\TrainingWeek.exe
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\bin\Debug\TrainingWeek.pdb
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.AssemblyReference.cache
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.Properties.Resources.resources
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.GenerateResource.cache
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.CoreCompileInputs.cache
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.exe
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.pdb
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.Main_Form.resources
+C:\Users\moham\source\repos\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.Login_Form.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.AssemblyReference.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.GenerateResource.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\TrainingWeek.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\bin\Debug\StudentRegistrationSystem.exe.config
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\bin\Debug\StudentRegistrationSystem.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\bin\Debug\StudentRegistrationSystem.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.Form3.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.Login_Form.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.Main_Form.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.Properties.Resources.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\TrainingWeek\obj\Debug\StudentRegistrationSystem.pdb

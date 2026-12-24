@@ -1,0 +1,12 @@
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\bin\Debug\StudentRegistrationSystem.exe.config
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\bin\Debug\StudentRegistrationSystem.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\bin\Debug\StudentRegistrationSystem.pdb
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegSys.csproj.AssemblyReference.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.Form3.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.Login_Form.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.Main_Form.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.Properties.Resources.resources
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegSys.csproj.GenerateResource.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegSys.csproj.CoreCompileInputs.cache
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.exe
+C:\Users\Mohamed\Documents\10010101101\Visual Programming\Forms\TrainingWeek\StudentRegSys\obj\Debug\StudentRegistrationSystem.pdb
